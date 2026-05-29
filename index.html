@@ -1,0 +1,184 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html amp lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arushoki Official - Pusat Media Kreatif & Platform Gaming Eksklusif | Jermaine Media</title>
+    <meta name="description" content="Arushoki hadir sebagai pusat inovasi digital dari Jermaine Media. Temukan platform gaming paling relevan dengan konten BTS eksklusif. Login ke hub resmi kami untuk pengalaman hiburan yang valid, aman, dan terpercaya di Indonesia." />
+    <link rel="canonical" href="https://jermainemedia.com/" />
+    <link href="https://snapy.photo/arushoki/favicon-arushoki.png" rel="icon" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+
+    <script async src="https://cdn.ampproject.org/v0.js"></script>
+
+    <style amp-boilerplate>
+      body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}
+    </style>
+    <noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+    <style amp-custom>
+      :root {
+        --c1: #00f2ff; --c2: #0072ff; --bg: #010816;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; background: var(--bg);
+        font-family: 'Rajdhani', sans-serif;
+        display: flex; justify-content: center;
+        overflow: hidden;
+      }
+      .app-container {
+        max-width: 500px; width: 100%; min-height: 100vh;
+        background: radial-gradient(ellipse at bottom, #001d3d 0%, #010816 100%);
+        padding: 20px; position: relative; overflow: hidden;
+        z-index: 1; border: 1px solid rgba(0, 242, 255, 0.1);
+      }
+
+      header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 0 25px;
+        position: relative;
+        z-index: 5;
+      }
+      header a {
+        display: flex;
+        justify-content: center;
+        filter: drop-shadow(0 0 15px rgba(0, 242, 255, 0.4));
+      }
+
+      .bg-fx { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+      .bubble {
+        position: absolute; bottom: -20px; background: rgba(0, 242, 255, 0.2);
+        border-radius: 50%; animation: rise var(--t) infinite ease-in;
+      }
+      @keyframes rise {
+        0% { transform: translateY(0) translateX(0) scale(0.5); opacity: 0; }
+        50% { opacity: 0.5; transform: translateX(20px); }
+        100% { transform: translateY(-100vh) translateX(-20px) scale(1.2); opacity: 0; }
+      }
+
+      .banner-wrap {
+        animation: float 4s ease-in-out infinite;
+        position: relative; border-radius: 20px; padding: 4px;
+        background: linear-gradient(45deg, var(--c1), var(--c2), var(--c1));
+        background-size: 200% 200%;
+        animation: float 4s ease-in-out infinite, gradientMove 3s linear infinite;
+        margin-bottom: 25px;
+      }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes gradientMove { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+
+      .banner-inner { border-radius: 16px; overflow: hidden; border: 2px solid var(--bg); }
+
+      .brand-title {
+        text-align: center; color: var(--c1); font-weight: 800;
+        font-size: 16px; letter-spacing: 4px; margin-bottom: 20px;
+        text-transform: uppercase; animation: neonPulse 1.5s infinite alternate;
+      }
+      @keyframes neonPulse {
+        from { text-shadow: 0 0 5px var(--c2), 0 0 10px var(--c2); }
+        to { text-shadow: 0 0 15px var(--c1), 0 0 25px var(--c1); }
+      }
+
+      .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 25px; }
+      .stat-item {
+        background: rgba(0, 114, 255, 0.1); border: 1px solid var(--c1);
+        padding: 10px 5px; border-radius: 12px; text-align: center;
+        box-shadow: 0 0 10px rgba(0, 242, 255, 0.1);
+      }
+      .stat-item b { display: block; color: #fff; font-size: 18px; }
+      .stat-item span { font-size: 10px; color: var(--c1); font-weight: 600; }
+
+      .action-area { display: flex; flex-direction: column; gap: 15px; }
+      .neon-btn {
+        position: relative; padding: 18px; text-align: center;
+        text-decoration: none; font-size: 22px; font-weight: 800;
+        border-radius: 50px; text-transform: uppercase;
+        transition: 0.3s; overflow: hidden;
+      }
+      .btn-main {
+        background: #fff; color: #000;
+        box-shadow: 0 0 20px var(--c1);
+        animation: shake 5s infinite;
+      }
+      .btn-main::before {
+        content: ''; position: absolute; top: 0; left: -100%;
+        width: 100%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(0,242,255,0.8), transparent);
+        animation: shine 2s infinite;
+      }
+      
+      @keyframes shine { 0% { left: -100%; } 100% { left: 100%; } }
+      @keyframes shake {
+        0%, 90%, 100% { transform: scale(1); }
+        93% { transform: scale(1.05); }
+        95% { transform: scale(0.95); }
+      }
+
+      .btn-sub {
+        border: 2px solid var(--c1); color: var(--c1);
+        background: rgba(0, 242, 255, 0.05);
+      }
+
+      .footer {
+        margin-top: 40px; text-align: center; font-size: 11px;
+        color: #4b6b8d; border-top: 1px solid rgba(0,242,255,0.2);
+        padding-top: 20px; letter-spacing: 1px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="app-container">
+      <div class="bg-fx">
+        <div class="bubble" style="left:5%; width:20px; height:20px; --t:7s;"></div>
+        <div class="bubble" style="left:25%; width:10px; height:10px; --t:11s;"></div>
+        <div class="bubble" style="left:45%; width:30px; height:30px; --t:9s;"></div>
+        <div class="bubble" style="left:65%; width:15px; height:15px; --t:13s;"></div>
+        <div class="bubble" style="left:85%; width:25px; height:25px; --t:8s;"></div>
+        <div class="bubble" style="left:15%; width:12px; height:12px; --t:10s;"></div>
+        <div class="bubble" style="left:75%; width:18px; height:18px; --t:12s;"></div>
+      </div>
+      
+      <header>
+        <a href="https://jermainemedia.com/">
+          <amp-img src="https://snapy.photo/arushoki/arushoki-logo.gif" alt="ARUSHOKI" width="280" height="90" layout="intrinsic"></amp-img>
+        </a>
+      </header>
+
+      <div class="brand-title">Arushoki Official - Pusat Media Kreatif & Platform Gaming Eksklusif | Jermaine Media</div>
+
+      <div class="banner-wrap">
+        <div class="banner-inner">
+          <amp-img src="https://imgsaya.online//me/2FUWlpIQyR.webp" width="600" height="600" layout="responsive" alt="Promo ARUSHOKI"></amp-img>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-item"><b>98.88%</b><span>RTP HOKI</span></div>
+        <div class="stat-item"><b>ARUSHOKI</b><span>TERHOKI</span></div>
+        <div class="stat-item"><b>VIP</b><span>SERVER</span></div>
+      </div>
+
+      <div class="action-area">
+        <a href="https://snapylink.pro/arushoki" class="neon-btn btn-main">LOGIN ARUSHOKI</a>
+        <a href="https://snapylink.pro/daftar-arushoki" class="neon-btn btn-sub">DAFTAR ARUSHOKI</a>
+      </div>
+
+      <div class="footer">
+        <p>&copy; 2026 <strong>ARUSHOKI</strong> • ARUSHOKI</p>
+        <p>Managed by <a href="https://jermainemedia.com/" style="color:var(--c1)">SEO IZIN BANGDA</a></p>
+      </div>
+    </div>
+
+  </body>
+</html>
